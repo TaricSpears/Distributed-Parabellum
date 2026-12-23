@@ -1086,12 +1086,14 @@ Sul campo di battaglia (\cref{fig:ui-game}), il soldato di turno è evidenziato 
 \begin{enumerate}
   \item Impostare eventualmente la direzione di lancio ($\to$ o $\leftarrow$), digitare una funzione matematica (es.\ \code{sin(x) * 3}, \code{0.05 * x\^{}2 - x} oppure \code{0}) e premere \textbf{Shoot}.
   \item In caso di tiro fuori turno, proiettile già in volo o errore di sintassi, un banner scuro temporaneo mostra il motivo del rifiuto lato server senza consumare il turno.
-  \item Premere il pulsante \textbf{Chat} in alto a sinistra per aprire o richiudere l'overlay della chat in-game (con contatore di messaggi non letti quando richiusa).
+  \item Premere il pulsante \textbf{Chat} in alto a sinistra per aprire o richiudere l'overlay della chat in-game (\cref{fig:ui-gamechat}), dotato di contatore dei messaggi non letti quando richiusa.
   \item Se il nodo server che ospita la partita subisce un crash, compare un breve avviso di riconnessione; appena il cluster ripristina l'entità su un nodo superstite, il client si riconnette in autonomia e prosegue dall'ultimo turno completato.
   \item Quando resta viva una sola squadra, tutti i client passano alla schermata finale (\emph{YOU WON!} o \emph{DEFEAT}) con il pulsante per tornare al menu principale.
 \end{enumerate}
 
-\appscreenshot{ui-game.png}{Campo di battaglia multiplayer con assi cartesiani, sprite delle squadre, ostacoli distruttibili, curva di traiettoria, barra di controllo e chat in-game.}{fig:ui-game}{Acquisire \code{GameView} di ScalaFX durante una partita online con una traiettoria o crateri e la chat in-game aperta.}
+\appscreenshot{ui-game.png}{Campo di battaglia multiplayer con assi cartesiani, sprite delle squadre, ostacoli distruttibili, power-up, traiettoria sinusoidale in corso e barra di controllo inferiore.}{fig:ui-game}{Acquisire \code{GameView} di ScalaFX durante una partita online con una traiettoria o crateri.}
+
+\appscreenshot{ui-gamechat.png}{Overlay della chat in-game aperto durante una partita online, con messaggi trasmessi in tempo reale a tutti i partecipanti.}{fig:ui-gamechat}{Acquisire \code{GameView} di ScalaFX con la chat in-game espansa.}
 
 % ==============================================================================
 \section{Autovalutazione}\label{self-evaluation}

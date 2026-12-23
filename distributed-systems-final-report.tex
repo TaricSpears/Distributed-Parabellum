@@ -1103,12 +1103,14 @@ On the battlefield (\cref{fig:ui-game}), the active soldier is highlighted with 
 \begin{enumerate}
   \item Toggle the firing direction button (\code{$\to$} or \code{$\leftarrow$}) as desired, enter a mathematical trajectory expression (e.g., \code{sin(x) * 3}, \code{0.05 * x\^{}2 - x}, or \code{0}), and click \textbf{Shoot}.
   \item If you shoot out of turn, while a projectile is still flying, or with an invalid syntax expression, a temporary dark banner displays the server's rejection reason without consuming your turn.
-  \item Click the top-left \textbf{Chat} toggle button at any time during an online match to expand the collapsible in-game chat overlay (showing an unread badge when collapsed).
+  \item Click the top-left \textbf{Chat} toggle button at any time during an online match to expand the collapsible in-game chat overlay (\cref{fig:ui-gamechat}), which displays an unread badge when collapsed.
   \item If the server node hosting your match crashes mid-game, a brief reconnecting banner appears; once the cluster recovers the entity on a surviving node, your client automatically reconnects and resumes seamlessly from the last completed turn.
   \item When only one team remains alive, all participants transition to the End-Game screen displaying \emph{YOU WON!} or \emph{DEFEAT} with a button to return cleanly to the main menu.
 \end{enumerate}
 
-\appscreenshot{ui-game.png}{Live multiplayer battlefield showing Cartesian axes, team sprites, destructible obstacles, trajectory curve, control bar, and collapsible in-game chat.}{fig:ui-game}{Capture the ScalaFX \code{GameView} during an active online match with a projectile trajectory or craters and the in-game chat expanded.}
+\appscreenshot{ui-game.png}{Live multiplayer battlefield showing Cartesian axes, team sprites, destructible obstacles, power-ups, an active sinusoidal trajectory, and the bottom control bar.}{fig:ui-game}{Capture the ScalaFX \code{GameView} during an active online match with a projectile trajectory or craters.}
+
+\appscreenshot{ui-gamechat.png}{In-game chat overlay expanded during an active online match, broadcasting messages to all participants in real time.}{fig:ui-gamechat}{Capture the ScalaFX \code{GameView} with the collapsible in-game chat overlay open.}
 
 % ==============================================================================
 \section{Self-Evaluation}\label{self-evaluation}
